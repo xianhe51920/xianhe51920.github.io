@@ -3,7 +3,7 @@
 本仓库是个人博客的**构建产物发布仓库**，由 GitHub Pages 自动部署上线。
 
 - 🌐 站点地址：<https://xianhe51920.github.io/>
-- 📚 内容方向：编程学习与课程备考笔记 —— C / Java / 前端（HTML·CSS·JS）/ 数据结构 / Markdown / 高等数学 / 大学物理 / 线性代数 / 概率论与数理统计
+- 📚 内容方向：编程学习与课程备考笔记 —— C / Java / 后端（MySQL·MyBatis·Spring Boot）/ 前端（HTML·CSS·JS·Vue）/ 数据结构 / Markdown / 高等数学 / 大学物理 / 线性代数 / 概率论与数理统计
 
 ## 说明
 

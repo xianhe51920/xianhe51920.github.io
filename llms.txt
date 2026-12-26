@@ -10,16 +10,38 @@ This is the llms.txt file for 仙鹤的学习小窝. It provides a machine-reada
 - [Archive](https://xianhe51920.github.io/archive/): Chronological index of all published writings.
 
 ## Articles
-- [数据结构（综述）](https://xianhe51920.github.io/posts/data-structure/): 数据结构：基本概念、顺序表、链表
+- [Vue 工程化与 Element Plus](https://xianhe51920.github.io/posts/vue-element-plus/): Vite 创建项目、单文件组件、组合式 API，Element Plus 表格、分页与表单
+- [Maven 高级](https://xianhe51920.github.io/posts/maven-advanced/): 分模块设计、继承与聚合、版本管理与私服
+- [Spring Boot 原理](https://xianhe51920.github.io/posts/springboot-principle/): 配置优先级、Bean 管理、起步依赖与自动配置，自定义 Starter
+- [AOP 面向切面编程](https://xianhe51920.github.io/posts/spring-aop/): 代理、通知、切入点表达式与连接点，用 AOP 记录操作日志
+- [登录认证](https://xianhe51920.github.io/posts/login-auth/): 会话技术对比、JWT 令牌、过滤器与拦截器
+- [后端开发总结](https://xianhe51920.github.io/posts/backend-summary/): 一次请求经过哪些层、框架之间的关系、公共机制如何贯穿项目
+- [教学管理系统后端实战](https://xianhe51920.github.io/posts/teaching-admin-backend/): 部门与员工管理、分页查询、事务、文件上传、配置、异常处理和数据统计
+- [JDBC 与 MyBatis](https://xianhe51920.github.io/posts/mybatis/): 从 JDBC 到 MyBatis：预编译 SQL、参数绑定、连接池、注解与 XML 映射
+- [数据结构（八）排序](https://xianhe51920.github.io/posts/data-structure-08-sort/): 各种排序的思路与手算过程，时间、空间和稳定性的比较，外部排序的概念
+- [数据结构（七）查找](https://xianhe51920.github.io/posts/data-structure-07-search/): 平均查找长度，折半与分块查找，二叉排序树、平衡树、B 树和散列表的概念与性质
+- [数据结构（六）图：应用](https://xianhe51920.github.io/posts/data-structure-06-graph-apps/): 最小生成树、最短路径、拓扑排序与关键路径的概念、性质和手算例子
+- [数据结构（六）图：存储与遍历](https://xianhe51920.github.io/posts/data-structure-06-graph/): 图的概念与性质，邻接矩阵和邻接表的对比，广度优先与深度优先遍历
+- [数据结构（五）树与二叉树](https://xianhe51920.github.io/posts/data-structure-05-tree/): 树和二叉树的概念与性质，四种遍历，线索树、森林转换、哈夫曼树与并查集
+- [数据结构（四）串](https://xianhe51920.github.io/posts/data-structure-04-string/): 串的概念与存储方式，朴素匹配和 KMP 的思路，手算 next 与 nextval
+- [数据结构（三）栈、队列和数组](https://xianhe51920.github.io/posts/data-structure-03-stack-queue/): 栈与队列的实现和应用，特殊矩阵的压缩存储
+- [数据结构（二）线性表](https://xianhe51920.github.io/posts/data-structure-02-linear-list/): 顺序表、单链表、双链表、循环链表与静态链表
+- [数据结构（一）绪论](https://xianhe51920.github.io/posts/data-structure-01-intro/): 基本概念、算法特性，时间与空间复杂度
+- [MySQL 数据库](https://xianhe51920.github.io/posts/mysql/): 建库建表、增删改查、约束，条件、分组、排序与分页查询
+- [Web 基础知识](https://xianhe51920.github.io/posts/web-basic/): Spring Boot Web 入门、HTTP 协议、分层解耦、IOC 与 DI
+- [Vue 3 与 Ajax 入门](https://xianhe51920.github.io/posts/vue-ajax/): Vue 常用指令、生命周期，用 Axios 发请求
+- [Maven 基础](https://xianhe51920.github.io/posts/maven-basic/): 核心概念、安装配置、IDEA 集成、依赖管理与生命周期，以及 JUnit 单元测试
+- [数据结构（综述）](https://xianhe51920.github.io/posts/data-structure/): 八章内容的目录：绪论、线性表、栈与队列、串、树、图、查找、排序
 - [Java 核心与 AI 开发进阶](https://xianhe51920.github.io/posts/java-core-ai-advanced/): Java 核心与 AI 开发进阶
-- [大二上物理](https://xianhe51920.github.io/posts/physics-oscillation/): 大二物理：振动方程、能量与合成、机械波
+- [大二上物理](https://xianhe51920.github.io/posts/physics-oscillation/): 大二物理：振动与波动、光学、气体与热力学
 - [Java 核心与 AI 开发基础](https://xianhe51920.github.io/posts/java-core-ai-basic/): Java 核心语法与 AI 开发基础
 - [C 语言过渡 C++](https://xianhe51920.github.io/posts/c-to-cpp/): 从 C 过渡到 C++
 - [C++ 常用头文件](https://xianhe51920.github.io/posts/cpp-headers/): C++ 常用头文件知识
 - [Git 与 GitHub](https://xianhe51920.github.io/posts/git-github/): Git 与 GitHub 入门与常用命令
 - [C 语言](https://xianhe51920.github.io/posts/c-language/): C 语言学习笔记
 - [线性代数笔记](https://xianhe51920.github.io/posts/linear-algebra/): 大一下线代：线性代数
-- [概率论与数理统计](https://xianhe51920.github.io/posts/probability-statistics/): 大二上概率论与数理统计
+- [JavaScript](https://xianhe51920.github.io/posts/javascript/): 从基础语法、Web APIs 到作用域、面向对象、深浅拷贝与 this
+- [概率论与数理统计](https://xianhe51920.github.io/posts/probability-statistics/): 大二上概率论与数理统计：从随机事件到参数估计与假设检验
 - [线性代数公式要点](https://xianhe51920.github.io/posts/linear-algebra-formulas/): 大一下线代：公式要点速览
 - [大学物理B1](https://xianhe51920.github.io/posts/physics-b1/): 大一下物理：大学物理 B1
 - [大物B1公式要点速览](https://xianhe51920.github.io/posts/physics-b1-formulas/): 大一下物理 B1 公式要点速览
